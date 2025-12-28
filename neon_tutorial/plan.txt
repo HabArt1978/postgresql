@@ -1,0 +1,44 @@
+4. Group Data:
+- GROUP BY
+- HAVING
+
+5. Set Operations:
+- UNION
+- INTERSECT
+- EXCEPT
+
+6. Common Table Expression (CTE)
+- Common Table Expression (CTE)
+
+7. Modifying Data
+- INSERT
+- INSERT multiple rows
+- UPDATE
+- UPDATE join
+- DELETE
+- UPSERT
+
+8. Transactions
+
+9. Import/Export (in DataGrip/DBeaver)
+
+10. Subquery
+- Subquery
+- Correlated Subquery
+- Exists
+
+11. Managing tables
+- PostgreSQL Data Types
+- SERIAL
+- ALTER TABLE
+- * Temporary table
+- Truncate table
+
+12. Database Constraints (all)
+
+13. - Data types (skip)
+
+14. Conditional expressions
+- CASE
+- COALESCE
+- CAST (:: syntax)

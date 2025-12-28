@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="SqlDialectMappings">
+    <file url="file://$PROJECT_DIR$/neon_tutorial/neon_home_work.sql" dialect="PostgreSQL" />
+    <file url="file://$PROJECT_DIR$/northwind_video_ru/1-distinct.sql" dialect="PostgreSQL" />
+    <file url="file://$PROJECT_DIR$/northwind_video_ru/2_aggregate functions.sql" dialect="PostgreSQL" />
+    <file url="file://$PROJECT_DIR$/northwind_video_ru/3-group_by.sql" dialect="PostgreSQL" />
+    <file url="file://$PROJECT_DIR$/northwind_video_ru/4_having.sql" dialect="PostgreSQL" />
+    <file url="file://$PROJECT_DIR$/northwind_video_ru/5-union_intersect_except.sql" dialect="PostgreSQL" />
+    <file url="file://$PROJECT_DIR$/northwind_video_ru/northwind_home_work.sql" dialect="PostgreSQL" />
+    <file url="PROJECT" dialect="PostgreSQL" />
+  </component>
+</project>
